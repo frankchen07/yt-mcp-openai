@@ -18,7 +18,7 @@ services:
       - scratch_audio:/data/scratch
       - model_cache:/root/.cache
     ports:
-      - "8001:8000"
+      - "127.0.0.1:8001:8000"
 
   db:
     image: pgvector/pgvector:pg16
@@ -34,7 +34,7 @@ services:
       interval: 5s
       retries: 10
     ports:
-      - "5434:5432"
+      - "127.0.0.1:5434:5432"
 
 volumes:
   pgdata:
